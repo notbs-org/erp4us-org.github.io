@@ -627,5 +627,8 @@
   "videos.intro": "Seven tasks, each in less than a minute. No sound, with captions in the picture. All companies and data are made up.",
   "videos.steps": "What happens in the video",
   "videos.seconds": "seconds",
+  "videos.star.title": "Do you like what we are building?",
+  "videos.star.text": "A star on GitHub helps more people find us.",
+  "videos.star.action": "Star us on GitHub",
   "videos.link": "Watch seven short videos"
 }
