@@ -9,6 +9,7 @@ export const releases = [
   "2026.12.20.4",
   "2026.12.22.9",
   "2026.12.23.1",
+  "2026.12.23.10",
 ];
 export const latest = releases[releases.length - 1]!;
 export const audiences = ["user", "admin", "developer"] as const;
