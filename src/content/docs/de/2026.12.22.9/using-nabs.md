@@ -208,6 +208,16 @@ Administratoren finden diese Bereiche unter **Administration**:
 | KI & Modelle             | Assistentenrouten wählen, Modelle und Verbindungen prüfen, das Monatsbudget sehen.               |
 | System                   | Prüfungen und Releases ansehen. Mit Diagnose und Host-Agent ein Update mit Sicherung bestätigen. |
 
+### Eine Person einladen
+
+1. Lege die Person unter **Administration → Benutzer** mit ihrer E-Mail-Adresse und ihren Rollen an. Mit dieser Adresse meldet sie sich später an.
+2. Du bekommst einen Link. Schicke ihn mit **Per E-Mail schicken** oder kopiere ihn mit **Link kopieren**.
+3. Die Person öffnet den Link, legt ihr Passwort fest und meldet sich an.
+
+Der Link gilt sieben Tage und nur einmal. Hat jemand sein Passwort vergessen, setzt du es bei der Person zurück und gibst den neuen Link weiter. Das alte Passwort gilt dann sofort nicht mehr.
+
+Einladungen gehen über das Postfach mit dem Zweck **Systemmails (Einladungen)**. Du legst es unter **Administration → E-Mail** an; es versendet nur und braucht keinen Posteingang. Ohne dieses Postfach nimmt Not Another Business System das allgemeine. Gibt es gar keines, kopierst du den Link.
+
 ### KI & Modelle
 
 Unter **Administration → KI & Modelle** siehst du, ob der Assistent ein Modell erreicht. Je Modell stehen der letzte erfolgreiche Aufruf und der letzte Fehler; mit **Verbindung testen** prüfst du sofort. Unter **Assistentenrouten** steht, welches Modellprofil für welche Aufgabe gespeichert und welches gerade aktiv ist. Mit **Routen ändern** wählst du ein anderes und speicherst. Dazu kommen das **Gemeinsame Monatsbudget** und der Stand der Dokumentsuche.

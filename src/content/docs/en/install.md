@@ -128,6 +128,6 @@ With the `diagnostics` profile and `nabsctl agent` running, review a newer relea
 
 ## More users
 
-Use **Administration → Users** to add people and **Roles** to set permissions. On the server, `nabsctl user list` and `nabsctl role list` show the current assignments and roles.
+Use **Administration → Users** to add people, pass on the link with which they set their password, and use **Roles** to set permissions. On the server, `nabsctl user list` and `nabsctl role list` show the current assignments and roles.
 
 Next: [Connect an AI model](../ai-model/).

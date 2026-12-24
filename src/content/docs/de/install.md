@@ -128,6 +128,6 @@ Mit dem Profil `diagnostics` und laufendem `nabsctl agent` kannst du ein neueres
 
 ## Weitere Benutzer
 
-Personen legst du in Administration → Benutzer an; was jede Rolle darf, wählst du in Administration → Rollen. Viele Benutzer auf einmal liest `nabsctl demo-data --users DATEI` aus einer Datei; siehe [Self-hosted install](https://github.com/notbs-org/platform/blob/main/docs/operations.md#self-hosted-install) im englischen Betriebshandbuch der Plattform.
+Personen legst du in Administration → Benutzer an und gibst ihnen den Link weiter, mit dem sie ihr Passwort festlegen; was jede Rolle darf, wählst du in Administration → Rollen. Viele Benutzer auf einmal liest `nabsctl demo-data --users DATEI` aus einer Datei; siehe [Self-hosted install](https://github.com/notbs-org/platform/blob/main/docs/operations.md#self-hosted-install) im englischen Betriebshandbuch der Plattform.
 
 Weiter: [Ein KI-Modell anbinden](../ai-model/).

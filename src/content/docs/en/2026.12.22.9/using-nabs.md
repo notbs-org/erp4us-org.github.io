@@ -208,6 +208,16 @@ Administrators find these areas under **Administration**:
 | AI & models         | Choose the assistant routing, check models and connections, see the monthly budget.               |
 | System              | Review checks and releases. With Diagnostics and the host agent, confirm an update with a backup. |
 
+### Invite a person
+
+1. Add the person under **Administration → Users** with their e-mail address and roles. They sign in with this address later.
+2. You get a link. Send it with **Send by e-mail** or copy it with **Copy link**.
+3. The person opens the link, sets a password and signs in.
+
+The link works once, for seven days. If someone forgot their password, reset it on their page and pass on the new link. The old password stops working right away.
+
+Invitations go through the mailbox with the purpose **System mail (invitations)**. You add it under **Administration → Mail**; it only sends and needs no inbox. Without it, Not Another Business System uses the general mailbox. If there is none, copy the link.
+
 ### AI & models
 
 **Administration → AI & models** shows whether the assistant reaches a model. Each model lists its last successful call and last error; **Test the connection** checks right away. **Assistant routing** shows which model profile is saved for which task and which one is active. **Change routing** picks another one and saves it. You also see the **Shared monthly budget** and the state of the document search.
