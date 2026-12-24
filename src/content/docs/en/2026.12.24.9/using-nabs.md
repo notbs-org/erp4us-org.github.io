@@ -273,7 +273,7 @@ The input at the top of every page takes searches and questions in your own word
 - “Which orders are at risk?”
 - “What was paid on this invoice?”
 
-The assistant answers with a short sentence and a small table, names the records it used and offers follow-up questions. Numbers of orders, quotations, purchase orders and articles open the record. **Copy customer text** takes over a text meant for the customer. You can simply ask on: it knows the last questions and answers, and asks back when several orders fit. It only sees what you may see. Free questions like these need a [connected AI model](../ai-model/).
+The assistant answers with a short sentence and a small table, names the records it used and offers follow-up questions. Numbers of orders, quotations, purchase orders and articles open the record. **Copy customer text** takes over a text meant for the customer. You can simply ask on: it knows the last questions and answers, and asks back when several orders fit. It only sees what you may see. It answers most of these examples without an AI model; for questions in your own words you need a [connected AI model](../ai-model/).
 
 The assistant opens as a side panel next to the page you are on and knows the open record. When something should change, it shows you a **proposal**. You choose **Apply**, **Edit** or **Discard**; a proposal stays open for a day. Nothing changes without a person. Everything also works without the assistant, through the sidebar.
 

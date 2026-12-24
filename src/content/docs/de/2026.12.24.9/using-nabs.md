@@ -273,7 +273,7 @@ Das Eingabefeld oben auf jeder Seite nimmt Suchen und Fragen in deinen Worten an
 - „Welche Aufträge sind gefährdet?“
 - „Was wurde auf diese Rechnung bezahlt?“
 
-Der Assistent antwortet mit einem kurzen Satz und einer kleinen Tabelle, nennt die verwendeten Datensätze und bietet Anschlussfragen an. Nummern von Aufträgen, Angeboten, Bestellungen und Artikeln öffnen den Vorgang. Einen Text für den Kunden übernimmst du mit **Kundentext kopieren**. Du kannst einfach nachfragen: Er kennt die letzten Fragen und Antworten. Passen mehrere Aufträge, fragt er zurück. Er sieht nur, was du sehen darfst. Für solche freien Fragen muss ein [KI-Modell angebunden](../ai-model/) sein.
+Der Assistent antwortet mit einem kurzen Satz und einer kleinen Tabelle, nennt die verwendeten Datensätze und bietet Anschlussfragen an. Nummern von Aufträgen, Angeboten, Bestellungen und Artikeln öffnen den Vorgang. Einen Text für den Kunden übernimmst du mit **Kundentext kopieren**. Du kannst einfach nachfragen: Er kennt die letzten Fragen und Antworten. Passen mehrere Aufträge, fragt er zurück. Er sieht nur, was du sehen darfst. Die meisten dieser Beispiele beantwortet er auch ohne KI-Modell; für Fragen in deinen Worten muss ein [KI-Modell angebunden](../ai-model/) sein.
 
 Der Assistent öffnet sich als Seitenfenster neben der Seite, auf der du bist, und kennt den offenen Datensatz. Soll sich etwas ändern, legt er dir einen **Vorschlag** vor. Du wählst **Übernehmen**, **Bearbeiten** oder **Verwerfen**; ein Vorschlag bleibt einen Tag offen. Ohne einen Menschen ändert sich nichts. Alles geht auch ohne Assistent über die Seitenleiste.
 
