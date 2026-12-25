@@ -48,6 +48,15 @@ node scripts/videos/record.mjs --out /tmp/videos # one scene: --scene bom --lang
 
 [`scenes.mjs`](scripts/videos/scenes.mjs) holds one task per scene with its captions. `wide` (16:9) is for this site, `tall` (4:5) for social networks. Scenes create records: run `nabsctl reset` and `demo-data` before recording again, and record after the screenshots.
 
+The setup and the update need an installation of their own, because one starts empty and the other waits for a newer release. [`install.mjs`](scripts/videos/install.mjs) records them; sign in once first, so that the first password is replaced:
+
+```sh
+node scripts/videos/install.mjs --out /tmp/videos --scene setup --lang de    # right after `nabsctl reset`
+node scripts/videos/install.mjs --out /tmp/videos --scene update --lang de   # an older release, `nabsctl agent` running
+```
+
+Every video ends with the same card: help us improve, leave us a star. Its words are in `scenes.mjs`.
+
 For the site, copy `wide/*.mp4` and `wide/*.webp` to `public/videos/` and `videos.json` to `src/`. The website stays free of external players and downloads, so the files are in this repository. Keep them small and replace only videos whose pages have visibly changed; a test refuses files over 2 MB. The social versions are not committed.
 
 ## Publishing a handbook release

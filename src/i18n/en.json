@@ -624,11 +624,11 @@
   "tour.ai.text": "Connect an AI program on your computer over MCP. It reads with your rights and can prepare changes that you confirm in the Workspace. What it reads goes to the model set up there. Off until an administrator allows it for the company.",
   "tour.ai.alt": "Page Own AI programs: the address to copy, three steps to connect and the note on where the data goes.",
   "videos.title": "Short videos",
-  "videos.intro": "Seven tasks, each in less than a minute. No sound, with captions in the picture. All companies and data are made up.",
+  "videos.intro": "From installation to quotation, each in about a minute or less. No sound, with captions in the picture. All companies and data are made up.",
   "videos.steps": "What happens in the video",
   "videos.seconds": "seconds",
   "videos.star.title": "Do you like what we are building?",
   "videos.star.text": "A star on GitHub helps more people find us.",
   "videos.star.action": "Star us on GitHub",
-  "videos.link": "Watch seven short videos"
+  "videos.link": "Watch nine short videos"
 }

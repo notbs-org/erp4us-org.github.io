@@ -1,8 +1,64 @@
 {
+  "setup": {
+    "de": {
+      "title": "In wenigen Minuten eingerichtet",
+      "seconds": 72,
+      "steps": [
+        "Herunterladen, einrichten, starten. Ein Linux-Rechner mit Docker reicht.",
+        "Danach führt dich eine kurze Liste durch die Einrichtung.",
+        "Firmendaten einmal eintragen. Sie stehen dann auf jedem Beleg.",
+        "Kunden? Zieh deine Tabelle einfach hinein.",
+        "Artikel, Preise und Bestand kommen aus einer Datei.",
+        "Allein unterwegs? Ein Klick. Kollegen lädst du später ein.",
+        "Und schon schreibst du dein erstes Angebot.",
+        "Fertig. So leicht wie bei Home Assistant oder Paperless."
+      ]
+    },
+    "en": {
+      "title": "Up and running in minutes",
+      "seconds": 72,
+      "steps": [
+        "Download, set up, start. A Linux machine with Docker is all it takes.",
+        "Then a short list walks you through the setup.",
+        "Enter your company details once. They appear on every document.",
+        "Customers? Just drop your spreadsheet.",
+        "Articles, prices and stock come from one file.",
+        "On your own? One click. Invite colleagues later.",
+        "And you are writing your first quotation.",
+        "Done. As easy as you know it from Home Assistant or Paperless."
+      ]
+    }
+  },
+  "update": {
+    "de": {
+      "title": "Updates auf Knopfdruck",
+      "seconds": 41,
+      "steps": [
+        "Eine neue Version ist da. Du siehst sie in der Administration.",
+        "Vorher steht da, was sich ändert.",
+        "Bestätigen. Den Rest macht das System.",
+        "Wartungsfenster: Alle sehen, was gerade passiert. Eingaben bleiben erhalten.",
+        "Erst die Sicherung, dann Dienst für Dienst neu. Hier im Zeitraffer.",
+        "Fertig, alle arbeiten weiter. Die Sicherung bleibt für den Fall der Fälle."
+      ]
+    },
+    "en": {
+      "title": "Updates at the push of a button",
+      "seconds": 37,
+      "steps": [
+        "A new release is out. You see it in Administration.",
+        "It tells you what will change beforehand.",
+        "Confirm. The system does the rest.",
+        "Maintenance window: everyone sees what is happening. Nobody loses their input.",
+        "First the backup, then service by service. Shown in fast motion.",
+        "Done, everyone carries on. The backup stays, just in case."
+      ]
+    }
+  },
   "calculation": {
     "de": {
       "title": "Kalkulieren und Angebot erstellen",
-      "seconds": 42,
+      "seconds": 44,
       "steps": [
         "Kalkulieren geht, bevor der Kunde feststeht.",
         "Pakete mit Material und Stunden. Rechts entsteht der Preis.",
@@ -17,7 +73,7 @@
     },
     "en": {
       "title": "Calculate a job and quote it",
-      "seconds": 42,
+      "seconds": 44,
       "steps": [
         "You can calculate before the customer is known.",
         "Packages with material and hours. The price builds up on the right.",
@@ -34,7 +90,7 @@
   "files": {
     "de": {
       "title": "Auftragsakte und Kundenakte",
-      "seconds": 34,
+      "seconds": 35,
       "steps": [
         "Die Startseite zeigt, welcher Auftrag hängt.",
         "In der Auftragsakte steht alles zu diesem Auftrag.",
@@ -42,12 +98,12 @@
         "Die Chronik: wer hat wann was gemacht, mit Belegen.",
         "Dasselbe gibt es für jeden Kunden. Such ihn einfach.",
         "Kundenakte: Angebote, Aufträge, Lieferungen, Rechnungen.",
-        "Rechts stehen Umsatz und offene Posten."
+        "Oben stehen Umsatz und offene Posten."
       ]
     },
     "en": {
       "title": "Order file and customer file",
-      "seconds": 34,
+      "seconds": 35,
       "steps": [
         "The start page shows which order is stuck.",
         "The order file holds everything about this order.",
@@ -55,14 +111,14 @@
         "The timeline: who did what and when, with the documents.",
         "The same exists for every customer. Just search.",
         "Customer file: quotations, orders, deliveries, invoices.",
-        "Revenue and open items are on the right."
+        "Revenue and open items are at the top."
       ]
     }
   },
   "board": {
     "de": {
       "title": "Auftragsdurchlauf auf dem Board",
-      "seconds": 29,
+      "seconds": 31,
       "steps": [
         "Wo steht welcher Auftrag?",
         "Jede Spalte ist eine Phase, jede Karte ein Auftrag.",
@@ -75,7 +131,7 @@
     },
     "en": {
       "title": "Follow orders on the board",
-      "seconds": 29,
+      "seconds": 31,
       "steps": [
         "Where does each order stand?",
         "Each column is a stage, each card an order.",
@@ -90,10 +146,10 @@
   "assistant": {
     "de": {
       "title": "Aus einer Anfrage wird ein Angebot",
-      "seconds": 25,
+      "seconds": 31,
       "steps": [
         "Eine Kundenanfrage ist als PDF gekommen.",
-        "Zieh die Datei in den Assistenten.",
+        "Zieh die Datei in den Assistenten und sag, was du brauchst.",
         "Er findet Kunde, Artikel und Mengen und nimmt deine Preise.",
         "Prüfen. Noch ist kein Angebot angelegt.",
         "Erst du übernimmst den Vorschlag.",
@@ -102,10 +158,10 @@
     },
     "en": {
       "title": "From an inquiry to a quotation",
-      "seconds": 26,
+      "seconds": 31,
       "steps": [
         "A customer sent an inquiry as a PDF.",
-        "Drop the file on the assistant.",
+        "Drop the file on the assistant and say what you need.",
         "It finds customer, articles and quantities and uses your prices.",
         "Check it. No quotation has been created yet.",
         "Only you apply the proposal.",
@@ -116,7 +172,7 @@
   "article": {
     "de": {
       "title": "Artikel anlegen und taggen",
-      "seconds": 34,
+      "seconds": 36,
       "steps": [
         "Ein neuer Artikel auf einer Seite.",
         "Name eintippen, die Artikelnummer wird vorgeschlagen.",
@@ -128,7 +184,7 @@
     },
     "en": {
       "title": "Create and tag an article",
-      "seconds": 35,
+      "seconds": 36,
       "steps": [
         "A new article on one page.",
         "Type the name; an article number is suggested.",
@@ -142,7 +198,7 @@
   "search": {
     "de": {
       "title": "Eine Suche für alles",
-      "seconds": 31,
+      "seconds": 26,
       "steps": [
         "Ein Feld für Kunden, Aufträge und Artikel.",
         "Ein Name …",
@@ -154,7 +210,7 @@
     },
     "en": {
       "title": "One search for everything",
-      "seconds": 26,
+      "seconds": 28,
       "steps": [
         "One field for customers, orders and articles.",
         "A name …",
@@ -168,7 +224,7 @@
   "bom": {
     "en": {
       "title": "The bill of materials on the article",
-      "seconds": 23,
+      "seconds": 25,
       "steps": [
         "Assemblies carry an icon. It leads to the bill of materials.",
         "Every level as a tree, with quantity and stock.",
@@ -179,7 +235,7 @@
     },
     "de": {
       "title": "Die Stückliste am Artikel",
-      "seconds": 22,
+      "seconds": 24,
       "steps": [
         "Baugruppen tragen ein Symbol. Es führt zur Stückliste.",
         "Alle Ebenen als Baum, mit Menge und Bestand.",

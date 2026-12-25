@@ -4,13 +4,21 @@ export const words = {
     locale: "de-DE",
     company: "Musterwerk",
     note: "Kurz gezeigt · mit erfundenen Beispieldaten",
-    end: "Open Source. Kostenlos, auch für Unternehmen.",
+    end: {
+      title: "Hilf uns, besser zu werden, und gib uns einen Stern auf GitHub",
+      url: "★ github.com/notbs-org/core",
+      note: "notbs.org · Open Source. Kostenlos, auch für Unternehmen.",
+    },
   },
   en: {
     locale: "en-US",
     company: "Example Machine",
     note: "A short walkthrough with made-up sample data",
-    end: "Open source. Free, also for businesses.",
+    end: {
+      title: "Help us improve and leave us a star on GitHub",
+      url: "★ github.com/notbs-org/core",
+      note: "notbs.org · Open source. Free, also for businesses.",
+    },
   },
 };
 
@@ -253,7 +261,7 @@ export const scenes = {
         "Die Chronik: wer hat wann was gemacht, mit Belegen.",
         "The timeline: who did what and when, with the documents.",
       );
-      await r.move(page.getByRole("button", { name: /SO-00000005\.pdf/ }));
+      await r.move(page.getByRole("button", { name: /SO-00000005.*\.pdf/ }));
       caption(
         "Dasselbe gibt es für jeden Kunden. Such ihn einfach.",
         "The same exists for every customer. Just search.",
@@ -274,12 +282,10 @@ export const scenes = {
         "Customer file: quotations, orders, deliveries, invoices.",
       );
       r.pause(1200);
-      const figures = page
-        .getByRole("heading", { name: /Kennzahlen|Figures/ })
-        .locator("xpath=ancestor::*[contains(., 'EUR')][1]");
+      const figures = page.locator("nabs-figure-tiles").first();
       caption(
-        "Rechts stehen Umsatz und offene Posten.",
-        "Revenue and open items are on the right.",
+        "Oben stehen Umsatz und offene Posten.",
+        "Revenue and open items are at the top.",
       );
       await r.mark(figures, 2200);
       r.poster = 4500;
@@ -358,10 +364,17 @@ export const scenes = {
       await r.click(name("button", "Assistent fragen", "Ask the assistant"));
       const panel = page.locator(".assistant-sheet");
       caption(
-        "Zieh die Datei in den Assistenten.",
-        "Drop the file on the assistant.",
+        "Zieh die Datei in den Assistenten und sag, was du brauchst.",
+        "Drop the file on the assistant and say what you need.",
       );
       await r.drop(panel, inquiry(lang));
+      await r.zoom({ x: 1000, y: 424, width: 536, height: 440 });
+      await r.type(
+        lang === "de"
+          ? "Mach daraus ein Angebot"
+          : "Make a quotation from this",
+      );
+      await r.click(panel.locator("button[type=submit]").last());
       const apply = name("button", "Übernehmen", "Apply");
       await apply.waitFor();
       await r.settle(400);
@@ -568,7 +581,7 @@ export const scenes = {
       );
       await r.fill(pieces, "3", { delay: 250 });
       await r.click(name("button", "Berechnen", "Calculate"), { after: 1200 });
-      const part = page.getByRole("link", { name: "PRT-3048" }).first();
+      const part = page.getByRole("link", { name: /PRT-/ }).nth(1);
       await r.mark(
         part.locator("xpath=ancestor::*[@role='treeitem'][1]"),
         2000,

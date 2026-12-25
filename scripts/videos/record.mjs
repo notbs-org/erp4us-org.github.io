@@ -70,7 +70,7 @@ for (const lang of values.lang.split(",")) {
         logo,
         title: scene.title[lang],
         note: text.note,
-        endNote: text.end,
+        end: text.end,
         out: file,
       });
       // The poster of the website; the PNG beside it is the full-size title card.
@@ -84,7 +84,7 @@ for (const lang of values.lang.split(",")) {
           steps: timeline.captions.map(({ text }) => text),
         },
       };
-      const ordered = Object.keys(scenes)
+      const ordered = ["setup", "update", ...Object.keys(scenes)]
         .filter((key) => list[key])
         .map((key) => [key, list[key]]);
       await writeFile(

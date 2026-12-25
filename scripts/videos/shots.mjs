@@ -205,6 +205,12 @@ const shots = {
       await button(page, /Assistent fragen|Ask the assistant/).click();
       const panel = page.locator(".assistant-sheet");
       await panel.locator("input[type=file]").setInputFiles(inquiry(lang));
+      await page.keyboard.type(
+        lang === "de"
+          ? "Mach daraus ein Angebot"
+          : "Make a quotation from this",
+      );
+      await page.keyboard.press("Enter");
       const apply = button(page, /^(Übernehmen|Apply)$/);
       await apply.waitFor();
       await apply.scrollIntoViewIfNeeded();

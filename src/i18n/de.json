@@ -624,11 +624,11 @@
   "tour.ai.text": "Verbinde ein KI-Programm auf deinem Computer über MCP. Es liest mit deinen Rechten und kann Änderungen vorbereiten, die du im Workspace bestätigst. Was es liest, geht an das Modell, das dort eingestellt ist. Aus, bis ein Administrator es für die Firma erlaubt.",
   "tour.ai.alt": "Seite Eigene KI-Programme: die Adresse zum Kopieren, drei Schritte zum Verbinden und der Hinweis, wohin die gelesenen Daten gehen.",
   "videos.title": "Kurz gezeigt",
-  "videos.intro": "Sieben Aufgaben, jeweils in weniger als einer Minute. Ohne Ton, mit Untertiteln im Bild. Alle Firmen und Daten sind erfunden.",
+  "videos.intro": "Von der Installation bis zum Angebot, jedes Video dauert höchstens gut eine Minute. Ohne Ton, mit Untertiteln im Bild. Alle Firmen und Daten sind erfunden.",
   "videos.steps": "Was im Video passiert",
   "videos.seconds": "Sekunden",
   "videos.star.title": "Gefällt dir, was hier entsteht?",
   "videos.star.text": "Mit einem Stern auf GitHub finden uns mehr Leute.",
   "videos.star.action": "Stern auf GitHub geben",
-  "videos.link": "Sieben kurze Videos ansehen"
+  "videos.link": "Neun kurze Videos ansehen"
 }
