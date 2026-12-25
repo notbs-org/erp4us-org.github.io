@@ -12,7 +12,7 @@ test("every video has both languages, a poster and a small file", async () => {
   for (const [id, languages] of Object.entries(videos))
     for (const lang of ["de", "en"]) {
       const { title, seconds, steps } = languages[lang];
-      assert.ok(title && seconds <= 60 && steps.length, `${id}-${lang}`);
+      assert.ok(title && seconds <= 75 && steps.length, `${id}-${lang}`);
       expected.push(`${id}-${lang}.mp4`, `${id}-${lang}.webp`);
     }
   assert.deepEqual((await readdir(folder)).sort(), expected.sort());

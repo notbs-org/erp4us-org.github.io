@@ -256,7 +256,7 @@ const FORMATS = {
   tall: { width: 1080, height: 1350, view: [1080, 900], widest: 860 },
 };
 const TITLE = 2200;
-const END = 2600;
+const END = 4500;
 const FADE = 350;
 
 function stateAt(timeline, t, format) {
@@ -350,7 +350,7 @@ function stateAt(timeline, t, format) {
 export async function render(
   browser,
   timeline,
-  { format, logo, title, note, endNote, out },
+  { format, logo, title, note, end: closing, out },
 ) {
   const { width, height } = FORMATS[format];
   const context = await browser.newContext({
@@ -399,9 +399,9 @@ export async function render(
     if (end > -FADE)
       state.card = {
         kind: "end",
-        title: "",
-        url: "notbs.org",
-        note: endNote,
+        title: closing.title,
+        url: closing.url,
+        note: closing.note,
         opacity: clamp((end + FADE) / FADE, 0, 1),
       };
     // A fully opaque card hides the rest, which then need not change the frame.
