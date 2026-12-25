@@ -26,7 +26,7 @@ Open Warehouses → Goods receipts and select the purchase order. Under Lines, c
 Open the purchase order under **Warehouses → Goods receipts** and choose **Book goods receipt**.
 
 - **Up to 10 open lines:** The open quantity of each line is entered already. Change only what arrived differently. If only some of it came, **Partial delivery** empties all quantities and you enter what you counted.
-- **11 or more open lines:** Nothing is entered, so that you do not book anything that is missing. Tick each line that arrived. If the whole delivery is complete, press the button for everything (**Alles da** in German) once. To find a certain line, use the search at the top with the article number, the name or the supplier’s number.
+- **11 or more open lines:** Nothing is entered, so that you do not book anything that is missing. Tick each line that arrived. If the whole delivery is complete, press **Everything arrived** once. To find a certain line, use the search at the top with the article number, the name or the supplier’s number.
 
 If the article already lies on a shelf, that shelf is proposed. The button for booking says how many pieces from how many lines you book.
 

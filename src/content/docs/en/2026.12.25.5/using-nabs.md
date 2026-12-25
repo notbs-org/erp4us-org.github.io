@@ -190,7 +190,7 @@ The columns may have the names you probably use already:
 
 German headings such as Artikelnummer, Menge, Bestand, Lagerplatz or Kundennummer work too. Columns that were not read are listed above the rows. You can download column templates on the same page. Write prices without a thousands separator, as 1250 or 1250.00: “1,250” is ambiguous.
 
-To read in only the stock, use **Warehouses → Import stock**. If the column **Shelf** or **Bin** names a storage location the warehouse already has, the goods lie there right after booking. The file replaces the stock with the counted quantity, it adds nothing to it. If goods came or went since the count, count again.
+To read in only the stock, use **Warehouses → Import stock**. If the column **Shelf** or **Bin** names a storage location the warehouse already has, the goods lie there right after booking. A location that is still missing is created by the booking; the check marks it as **New** first. For that you need the permissions to put stock away and to edit the warehouse, otherwise the column stays unread. The file replaces the stock with the counted quantity, it adds nothing to it. If goods came or went since the count, count again.
 
 ## Export lists
 

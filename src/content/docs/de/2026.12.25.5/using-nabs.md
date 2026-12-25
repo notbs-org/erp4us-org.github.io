@@ -190,7 +190,7 @@ Die Spalten dürfen so heißen, wie du sie wahrscheinlich schon nennst:
 
 Welche Spalten nicht gelesen wurden, steht über den Zeilen. Auf derselben Seite kannst du Spaltenvorlagen herunterladen. Schreibe Preise ohne Tausenderpunkt, also 1250 oder 1250,00: „1.250“ ist nicht eindeutig.
 
-Nur den Bestand liest du unter **Lagerverwaltung → Bestand importieren** ein. Nennt die Spalte **Lagerplatz** einen Platz, den es im Lager schon gibt, liegt die Ware nach dem Buchen gleich dort. Die Datei ersetzt den Bestand durch die gezählte Menge, sie zählt nichts dazu. Kam oder ging seit der Zählung Ware, zähle neu.
+Nur den Bestand liest du unter **Lagerverwaltung → Bestand importieren** ein. Nennt die Spalte **Lagerplatz** einen Platz, den es im Lager schon gibt, liegt die Ware nach dem Buchen gleich dort. Einen Platz, der noch fehlt, legt das Buchen an; vorher ist er in der Prüfung als **Neu** markiert. Dafür brauchst du die Rechte zum Einlagern und zum Ändern des Lagers, sonst bleibt die Spalte ungelesen. Die Datei ersetzt den Bestand durch die gezählte Menge, sie zählt nichts dazu. Kam oder ging seit der Zählung Ware, zähle neu.
 
 ## Listen exportieren
 
