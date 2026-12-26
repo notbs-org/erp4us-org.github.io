@@ -204,16 +204,22 @@ const schema = article
             >
               {t("nav.manifest")}
             </a>
-            {(["vision", "architecture", "industries", "roadmap"] as const).map(
-              (p) => (
-                <a
-                  href={path(locale, p)}
-                  aria-current={p === page ? "page" : undefined}
-                >
-                  {t(`nav.${p}`)}
-                </a>
-              ),
-            )}
+            {(
+              [
+                "news",
+                "vision",
+                "architecture",
+                "industries",
+                "roadmap",
+              ] as const
+            ).map((p) => (
+              <a
+                href={path(locale, p)}
+                aria-current={p === page ? "page" : undefined}
+              >
+                {t(`nav.${p}`)}
+              </a>
+            ))}
           </div>
         </details>
         <a

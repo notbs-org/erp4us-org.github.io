@@ -34,6 +34,8 @@ try {
       "/machine-building/",
       "/manufacturing/",
       "/warehouse/",
+      "/services/",
+      "/news/",
       "/architecture/",
       "/contribute/",
       "/community/",

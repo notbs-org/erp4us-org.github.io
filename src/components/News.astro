@@ -1,0 +1,91 @@
+---
+// What is new in plain words, and below it the release notes of every version
+// as scripts/releases.mjs read them from GitHub at build time.
+import news from "../news.json";
+import releases from "../releases.json";
+import { organization, path, translate, type Locale } from "../site";
+
+const { locale } = Astro.props as { locale: Locale };
+const t = (key: string) => translate(locale, `news.${key}`);
+const day = (date: string) =>
+  new Intl.DateTimeFormat(locale, {
+    dateStyle: "long",
+    timeZone: "UTC",
+  }).format(new Date(date));
+// Versions older than the list below are read on GitHub.
+const link = (version: string) =>
+  releases.some((release) => release.version === version)
+    ? `#v${version}`
+    : `${organization}/platform/releases/tag/${version}`;
+---
+
+<section class="panel" aria-labelledby="news-list">
+  <h2 id="news-list">{t("features")}</h2>
+  <ul class="entry-list">
+    {news.map(({ version, date, [locale]: { title, text } }) => (
+      <li>
+        <p class="entry-meta">
+          <time datetime={date}>{day(date)}</time> · {t("since")}{" "}
+          <a href={link(version)}>{version}</a>
+        </p>
+        <h3>{title}</h3>
+        <p>{text}</p>
+      </li>
+    ))}
+  </ul>
+</section>
+<section class="panel" id="releases" aria-labelledby="releases-title">
+  <h2 id="releases-title">{t("releases")}</h2>
+  <p>
+    {t("releasesIntro")}{" "}
+    <a href={`${path(locale, "docs")}updates-and-backups/`}>{t("update")}</a>
+  </p>
+  {releases.map(({ version, date, url, notes }, index) => (
+    <details class="release" id={`v${version}`} open={index === 0}>
+      <summary>
+        <strong>{version}</strong> <time datetime={date}>{day(date)}</time>
+      </summary>
+      <ul lang="en">
+        {notes.map((note) => (
+          <li>{note}</li>
+        ))}
+      </ul>
+      <p class="section-note">
+        <a href={url}>GitHub</a>
+      </p>
+    </details>
+  ))}
+  <p class="section-note">
+    <a href={`${organization}/platform/releases`}>{t("all")}</a>
+  </p>
+</section>
+<script>
+  // A link to a version opens it.
+  const open = () => {
+    const entry = document.getElementById(location.hash.slice(1));
+    if (entry instanceof HTMLDetailsElement) {
+      entry.open = true;
+      entry.scrollIntoView();
+    }
+  };
+  addEventListener("hashchange", open);
+  open();
+</script>
+<style>
+  .entry-list p:not(.entry-meta) {
+    max-width: 72ch;
+  }
+  .release {
+    border-block-start: 1px solid var(--edge);
+    padding-block: 0.6rem;
+  }
+  .release summary {
+    cursor: pointer;
+    min-height: 24px;
+  }
+  .release time {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-inline-start: 0.5rem;
+  }
+</style>

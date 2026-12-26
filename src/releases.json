@@ -1,0 +1,441 @@
+[
+  {
+    "version": "2026.12.26.5",
+    "date": "2026-12-26",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.26.5",
+    "notes": [
+      "Credit notes over a part of an invoice can be sent by email.",
+      "The booking export names the missing account in the affected row.",
+      "Type an invoice number or a serial number into the assistant to open the record.",
+      "Send a credit note over a part of an invoice by email, right from the invoice.",
+      "A second final invoice for the same order points to the first one.",
+      "Recurring invoices show how many periods are open and up to which day they are billed."
+    ]
+  },
+  {
+    "version": "2026.12.26.4",
+    "date": "2026-12-26",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.26.4",
+    "notes": [
+      "The assistant now works with models whose provider returns tool calls separately, and says so when it looked nothing up.",
+      "An order whose delivery date could not be checked is no longer reported as on track.",
+      "A bank payment that names an order is no longer matched with a payment for another order.",
+      "An invoice is only issued at the total shown before; when a price changed meanwhile, the new total is shown first.",
+      "A recurring invoice names the valid invoice after a cancelled one was issued again.",
+      "An invoice is only issued at the total shown; when it changed meanwhile, you see the new one first.",
+      "The assistant's list of what can be billed leads straight to the recurring invoice."
+    ]
+  },
+  {
+    "version": "2026.12.26.3",
+    "date": "2026-12-26",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.26.3",
+    "notes": [
+      "Invoice services without an order, and keep subscriptions, licences and maintenance contracts as recurring invoices that are ready to check and issue when due.",
+      "Write an invoice for services without an order.",
+      "Bill subscriptions, licences and maintenance contracts with recurring invoices that show on the start page when due."
+    ]
+  },
+  {
+    "version": "2026.12.26.2",
+    "date": "2026-12-26",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.26.2",
+    "notes": [
+      "Credit a part of an invoice, agree a cash discount, and bill an order in advance with progress and final invoices.",
+      "After merging two suppliers, articles are ordered from the one you keep.",
+      "The list of warehouses says in which one the company's orders are booked.",
+      "Inventory lists the Kanban replenishment points.",
+      "The assistant now lets the language model understand every question, keeps the conversation in mind, and falls back to the simple answers when the model is away.",
+      "A line of a quotation or an order takes up to 1,000,000 pieces instead of 1000.",
+      "The demo data shows a progress invoice, a credit note over a part of an invoice and a customer with a cash discount.",
+      "The Kanban pages use plain words and formatted quantities, and a refill is posted without ticking both bins.",
+      "Credit a part of an invoice, by pieces or by amount, and record money paid back.",
+      "Agree a cash discount with a customer; it goes onto the invoice, and a payment short by it settles the invoice.",
+      "Bill a part of an order before the delivery; later invoices deduct it.",
+      "The Kanban page lists all replenishment points."
+    ]
+  },
+  {
+    "version": "2026.12.26.1",
+    "date": "2026-12-26",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.26.1",
+    "notes": [
+      "The assistant takes \"the purchase order\" as the one named last, the order board counts dates nobody could check, and a supplier invoice made out to another company is flagged.",
+      "The export for the tax advisor can say beforehand which invoices still need an account.",
+      "A payment from somebody other than the customer waits for your choice instead of proposing the invoice as fitting.",
+      "The export for the tax advisor has fields for the accounts and shows which invoices still lack one.",
+      "The order board counts orders whose delivery date could not be checked, and a supplier invoice made out to another company is flagged."
+    ]
+  },
+  {
+    "version": "2026.12.25.9",
+    "date": "2026-12-25",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.25.9",
+    "notes": [
+      "An invoice is only issued when the company data it must show are complete; a tax number can be stored next to the VAT ID.",
+      "An invoice without VAT to a business in another EU country is only issued with the customer's VAT ID.",
+      "The first invoice number can be set, and invoices carry the local date.",
+      "A payment recorded by mistake can be taken back with a reason.",
+      "The customer's order number, the delivery address and prices not yet billed can be corrected on an order, also after shipping.",
+      "The electronic invoice contains the bank account and the customer's order number.",
+      "Company data has a field for the tax number, and you can choose the number your invoices continue from before you issue the first one.",
+      "Before you issue an invoice, you see which company or customer details are still missing.",
+      "You can take back a payment that was recorded by mistake; it stays visible with your reason.",
+      "You can add the customer's order number and another delivery place to an order, and correct prices that are not invoiced yet, even after shipping."
+    ]
+  },
+  {
+    "version": "2026.12.25.8",
+    "date": "2026-12-25",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.25.8",
+    "notes": [
+      "The assistant answers \"What needs my attention today?\" for every role from the start page, understands follow-up questions better, asks suppliers about overdue purchase orders and compares revenue with last month."
+    ]
+  },
+  {
+    "version": "2026.12.25.7",
+    "date": "2026-12-25",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.25.7",
+    "notes": [
+      "Orders show what they have cost so far against the calculation, for people who may see purchase prices.",
+      "The order list and the assistant show everything delivered that is not billed yet.",
+      "Invoices handle deliveries within the EU, reverse charge and export with the right reason on the PDF and in the e-invoice.",
+      "Quotations and orders tell early when a customer is supplied abroad; articles have customs tariff number, country of origin and net weight.",
+      "The invoice preview points out a VAT rate that is not the article's.",
+      "A free purchase order can be stated for a sales order and counts towards its costs.",
+      "The order file shows costs so far against the calculation, with the margin.",
+      "The order list can show everything that is ready to bill.",
+      "An invoice line can be a delivery within the EU, reverse charge or export; NABS suggests the case and points out an unusual VAT rate.",
+      "Quotations and orders tell early when a customer is supplied abroad.",
+      "Articles have customs tariff number, country of origin and net weight; customers have a VAT ID.",
+      "A free purchase order can be stated for a sales order."
+    ]
+  },
+  {
+    "version": "2026.12.25.6",
+    "date": "2026-12-25",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.25.6",
+    "notes": [
+      "The assistant checks a note against its order and knows how reliably suppliers delivered.",
+      "A prepared invoice mail attaches the e-invoice beside the PDF.",
+      "A new customer is proposed with contact and address in one step.",
+      "The first stock of one article may lie on several shelves in one import file.",
+      "A prepared goods receipt shows what was ordered, what is here and what is booked now.",
+      "After an update an open page shows the new version and offers to reload."
+    ]
+  },
+  {
+    "version": "2026.12.25.5",
+    "date": "2026-12-25",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.25.5",
+    "notes": [
+      "The stock import reads the storage location of each article and creates missing ones.",
+      "Imports understand the headings \"Nummer\" and \"Number\" and the unit \"Stk\".",
+      "Booking a goods receipt with many lines starts empty: tick what arrived, or take everything with one click.",
+      "The stock import shows on which shelf each article goes and marks new shelves.",
+      "On phones the header takes one row instead of two, and article names in the goods receipt are no longer cut off."
+    ]
+  },
+  {
+    "version": "2026.12.25.4",
+    "date": "2026-12-25",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.25.4",
+    "notes": [
+      "The assistant looks up a record named in the question before saying it cannot help.",
+      "When the assistant cannot prove or finish an answer, it still tells you what the orders it read say.",
+      "Ask for a table of what is ready for pickup and you get ordered, shipped, open and ready quantities.",
+      "The assistant tells you when an order number was misread, for example P0 instead of PO, and when a purchase order you want to ask about has already been received.",
+      "Stock and article lists with the heading \"Article no.\" import as they are.",
+      "The list of people shows who is invited, until when the link works, and when everybody last signed in.",
+      "\"I work alone\" in the setup now counts for the whole company, not only for one browser.",
+      "Setup and letterhead tell you before the first invoice that a VAT ID is needed for electronic invoices.",
+      "The stock journal shows who booked."
+    ]
+  },
+  {
+    "version": "2026.12.25.3",
+    "date": "2026-12-25",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.25.3",
+    "notes": [
+      "The assistant finds articles by their technical data and counts days between two dates written in short.",
+      "The import reads plain customer and price lists with headings such as Kundennummer, PLZ and Preis.",
+      "A bank entry that takes money away or names a credit note is left to a person.",
+      "The order says when a supplier delivers after the customer's date.",
+      "The quotation shows each line's total while you type and asks whether a price of 0 is meant.",
+      "The first setup opens a new quotation directly, and \"I work alone\" ticks off the invitation of colleagues.",
+      "With several warehouses, shelf choices name the warehouse, and the stock import says when it replaces stock."
+    ]
+  },
+  {
+    "version": "2026.12.25.2",
+    "date": "2026-12-25",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.25.2",
+    "notes": [
+      "The assistant understands \"Wareneingang für PO-23\" and \"Rechnung für Auftrag 21 erstellen\" without a language model, and its tables say every status in your language.",
+      "A day in the working time has at most 24 hours, and two corrections at the same time no longer overwrite each other.",
+      "The assistant no longer answers with an error message when a single lookup in a longer question fails.",
+      "Recorded time: a day holds at most 24 hours, and two corrections at the same moment no longer overwrite each other.",
+      "The article list fits on small laptops, and \"articles without a supplier\" leaves out what the company builds itself.",
+      "Say how an article is bought or sold in one line, such as \"1 box = 12 pieces\".",
+      "Warehouse movements and the parts of a BOM draft are compact tables; missing and used parts open the article.",
+      "Purchase orders show their prices on a phone."
+    ]
+  },
+  {
+    "version": "2026.12.25.10",
+    "date": "2026-12-25",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.25.10",
+    "notes": [
+      "The export for the tax adviser books supplier invoices without VAT to an account per tax case, and names customer invoices without an electronic invoice.",
+      "A payment in the bank statement that names an order is proposed for that order only.",
+      "The order's history shows who moved the delivery date, from when to when.",
+      "The assistant reads the order, purchase order or invoice a follow-up question goes on from.",
+      "The assistant keeps the records it found when it cannot prove its answer, and names the columns in German.",
+      "The order flow says when a delivery date could not be checked."
+    ]
+  },
+  {
+    "version": "2026.12.25.1",
+    "date": "2026-12-25",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.25.1",
+    "notes": [
+      "The assistant answers \"When will SO-00000028 be delivered?\" with the date and \"Where is PRT-3017?\" for exactly that article, also without an AI model.",
+      "The reorder proposal also finds articles below their minimum stock when more than 200 articles have one.",
+      "\"Motoren suchen\" in the search opens the same result page as \"motor\".",
+      "Forms for articles, warehouses, storage locations, quotations and orders say in plain words what is missing or wrong.",
+      "A sales order shows the purchase orders raised for it.",
+      "The offer form points out a price that is far from the catalog price.",
+      "On a phone, lists start higher up: filters and sorting share one row, and the reorder list is compact.",
+      "The administration no longer shows a failure for parts that an installation does not have.",
+      "Recorded time dropped on a day to come stays where it was."
+    ]
+  },
+  {
+    "version": "2026.12.24.9",
+    "date": "2026-12-24",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.24.9",
+    "notes": [
+      "The product file keeps serial numbers of built-in parts and details such as firmware versions, and the search finds a machine by them. Working time is recorded on orders, assembly orders and service cases only.",
+      "The product file keeps serial numbers and details such as firmware for each part and for the product, and the search finds products by them.",
+      "Articles show a symbol for their kind: goods, machine, spare part, bought-in part or service.",
+      "Working time is booked on an order, an assembly order or a service case, chosen from suggestions."
+    ]
+  },
+  {
+    "version": "2026.12.24.8",
+    "date": "2026-12-24",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.24.8",
+    "notes": [
+      "Mark orders and other work as favourites to record working time with one click.",
+      "Labels are printed for parcels only.",
+      "Record working time in a week view: drag an order onto a day and choose 2, 4 or 8 hours, with favourites.",
+      "Type dates as plain digits, for example 2412.",
+      "Link documents to orders, customers, suppliers and other records through one search with suggestions."
+    ]
+  },
+  {
+    "version": "2026.12.24.7",
+    "date": "2026-12-24",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.24.7",
+    "notes": [
+      "The demo data has all working times again, a bank entry listed twice is no longer booked twice when the payer is spelled differently, and \"my hours today\" counts only today.",
+      "Typing a customer's name and pressing Enter now starts the time on their order, and a bank payment from somebody else waits until you choose the invoice."
+    ]
+  },
+  {
+    "version": "2026.12.24.6",
+    "date": "2026-12-24",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.24.6",
+    "notes": [
+      "The bank statement asks before it records a doubtful payment, and working time is never recorded twice after a lost answer.",
+      "Working time finds an order by the customer's name and never records twice after a lost answer.",
+      "The bank statement says which payments a person should check, and why.",
+      "A disputed supplier invoice first offers to write to the supplier."
+    ]
+  },
+  {
+    "version": "2026.12.24.5",
+    "date": "2026-12-24",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.24.5",
+    "notes": [
+      "A payment date more than five years back is refused.",
+      "Order missing parts straight from the order; confirm and cancel stock purchase orders on their page; see supplier invoices on the purchase order; search shelves; count a shelf in one step.",
+      "A cleared search no longer comes back on reload; a payment date more than five years back is refused; another kind of work clears the acceptance."
+    ]
+  },
+  {
+    "version": "2026.12.24.4",
+    "date": "2026-12-24",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.24.4",
+    "notes": [
+      "The stock import accepts an article list with a quantity column and leaves out rows without a quantity.",
+      "Record working time on orders, assembly orders and service cases, also by telling the assistant; administrators switch it on per company.",
+      "Read a bank statement (CAMT.053): incoming payments find their invoice, a person confirms them.",
+      "An article file can bring the opening stock along; it is booked as a second step.",
+      "Record working time: say what you are working on, in the header, on the record or to the assistant; a company switches it on.",
+      "Read a bank statement and record its incoming payments on their invoices; a company switches it on."
+    ]
+  },
+  {
+    "version": "2026.12.24.3",
+    "date": "2026-12-24",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.24.3",
+    "notes": [
+      "The article import and export include the VAT rate.",
+      "The stock import refuses services and articles listed twice.",
+      "A mail never leaves from a mailbox meant for something else.",
+      "The setup list can be opened again under Administration.",
+      "The mail dialog shows the address a mail is sent from.",
+      "The search finds every page of the menu, also by words such as \"opening stock\"."
+    ]
+  },
+  {
+    "version": "2026.12.24.2",
+    "date": "2026-12-24",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.24.2",
+    "notes": [
+      "One bank transfer can no longer be booked twice on an invoice by accident; a second equal payment is recorded after confirming it.",
+      "The assistant answers from the records whether parts are reserved, whether stock is enough for packages, the last invoice, invoice differences and customers by revenue.",
+      "New people get a link and choose their own password; an administrator copies the link or sends it by e-mail.",
+      "Mail from the system itself, such as invitations, can have its own sending account.",
+      "The assistant proposes the next number in the numbering most customers or suppliers use.",
+      "When the assistant prepares a customer or supplier without an address, it says that the contact has to be added later as well.",
+      "The assistant finds the payments of an invoice by its short number too.",
+      "The assistant says plainly when an order has nothing left to ship.",
+      "The assistant understands \"Bestand von … auf … setzen\".",
+      "The assistant names open service cases of a customer in German instead of calling them blocked orders.",
+      "Supplier invoices find their purchase order even when the reference contains more than its number.",
+      "Discounts and charges on a supplier invoice line are read and no longer reported as a deviation.",
+      "ZUGFeRD and Factur-X invoices from more accounting programs can be read.",
+      "The article import reads units by their name (\"Stück\", \"Meter\") and refuses units the company does not have.",
+      "Stock can no longer be booked for article numbers that do not exist, neither by import nor by correcting the stock.",
+      "Purchase orders print long article names and the delivery address in full.",
+      "German quotations, order confirmations, invoices and delivery notes name the unit, for example \"4 Karton\" instead of \"4 CASE\".",
+      "Letters to customers and suppliers in your own country no longer print the country code below the address.",
+      "Mailboxes work with folder names that contain umlauts, such as \"Gelöschte Elemente\".",
+      "Stock counts are listed newest first.",
+      "The assistant understands quantities such as \"5 Stück\" in commands, and \"Angebot für Müller GmbH: 2× NM-1000\".",
+      "Administrators set a text that people read on the sign-in page, for example the company's name.",
+      "German quotation marks print correctly in PDF documents.",
+      "Supplier invoices with line discounts and more PDF forms are read correctly.",
+      "Mistyped article numbers get no first stock, and the article import names unknown units.",
+      "German sales documents name units in German; long article names print in full.",
+      "Book a partial delivery with one click; a wrong entry names its line; recording the same payment twice asks first.",
+      "E-mail settings have an own account for mail the system sends itself.",
+      "The notice at the top of an order disappears as soon as the missing parts are ordered.",
+      "When an order change cannot be saved, the form names the line with the wrong quantity.",
+      "With several warehouses, goods receipt, delivery and moving only offer the shelves that can take the goods.",
+      "An order shows the purchase steps only when there is something to buy, and says correctly how far they are.",
+      "Commands such as \"Ship order 42\" typed into the search go to the assistant.",
+      "The proposal for a new article no longer names a price or file that is not there.",
+      "One order, one day, one part and one row are no longer counted in the plural.",
+      "Work recorded on the same day is listed newest first in the life story of a delivered product.",
+      "Using a guided flow no longer closes the dialog of the step and keeps what was typed.",
+      "Words typed into the search while a page is still loading are no longer lost.",
+      "An order says when the warehouse could not follow its last change or cancellation.",
+      "Asking which articles have fewer than a number of pieces in stock is answered by the assistant again.",
+      "Lists show the day of a shipment, purchase or export in your own time zone.",
+      "none, covered by notbs-org/core#989.",
+      "The assistant mailbox no longer offers to save an empty list of senders when the senders could not be loaded.",
+      "Goods receipts list every purchase order that still waits for goods, the earliest due first; older ones used to be missing after 50 newer orders.",
+      "An order file no longer reports quotations and mail as unreadable to people who have no permission to read them.",
+      "Supplier invoice lines show their discounts and charges.",
+      "The payment terms of supplier invoices show cash discounts in words instead of a code.",
+      "Supplier invoice lines name their unit in words people know instead of the code on the e-invoice.",
+      "A number scanned or typed quickly into the search opens its record right away.",
+      "The bill of materials on an article page shows \"Expand all\" and the note on \"Already built in\" only where they apply.",
+      "Article attributes show numbers and units in German where the page is German.",
+      "none, test only.",
+      "The form for a Kanban replenishment point says which entry is wrong and accepts article numbers in lower case.",
+      "The form for a purchase order counts and marks an empty supplier and article as missing.",
+      "A delivered assembly order no longer says that its pieces are ready to ship, and its BOM revision opens the bill of materials.",
+      "The partner form says which entry is wrong.",
+      "The goods receipts show every order that still waits for goods, and only shelves that can take the goods are offered.",
+      "Forms for partners, purchase orders and Kanban points name the wrong or missing entry.",
+      "Text typed while a page loads is kept, and a scanned number followed by Enter opens the record.",
+      "Supplier invoices show line discounts and cash discounts in words."
+    ]
+  },
+  {
+    "version": "2026.12.24.1",
+    "date": "2026-12-24",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.24.1",
+    "notes": [
+      "A machine can be reported finished although a part is missing; the part is fitted later with one step.",
+      "An assembly can be reported finished even after its order line was removed; the pieces go to stock.",
+      "The partner directory finds partners by mail address and by number without prefix.",
+      "A machine can be reported finished although a part is missing; \"Parts fitted\" books it later.",
+      "A service case created from a mail starts with what the customer wrote, and the mail links to it.",
+      "The partner directory finds mail addresses and numbers without choosing customer or supplier."
+    ]
+  },
+  {
+    "version": "2026.12.23.9",
+    "date": "2026-12-23",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.23.9",
+    "notes": [
+      "The list of stock movements shows goods receipts, shipments, assemblies and stock corrections.",
+      "The assistant answers what was paid on an invoice and links to the invoice or the product file."
+    ]
+  },
+  {
+    "version": "2026.12.23.8",
+    "date": "2026-12-23",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.23.8",
+    "notes": [
+      "The assistant follows the conversation, asks back when several orders fit, and shows calculations step by step.",
+      "The invoice preview says what the e-invoice is still missing, before the invoice is final.",
+      "The parcel label shows a long sender address in full.",
+      "A question about another order is no longer mixed with the order that is open.",
+      "Right after confirming or shipping, an order says that inventory is catching up instead of showing old figures."
+    ]
+  },
+  {
+    "version": "2026.12.23.7",
+    "date": "2026-12-23",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.23.7",
+    "notes": [
+      "Guided flows lead you step by step through the real screens, from the quotation to the invoice.",
+      "A new company sees on the start page what to set up and what is already done.",
+      "An accepted quotation opens its order with one button."
+    ]
+  },
+  {
+    "version": "2026.12.23.6",
+    "date": "2026-12-23",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.23.6",
+    "notes": [
+      "Every delivered product has its own file with its history and service cases, from the first report to the finished work.",
+      "Orders, goods receipts and deliveries booked later keep the day they really happened.",
+      "How long stock has been there and what no longer moves now counts goods receipts, deliveries, assemblies and stock corrections; before, most articles had no age.",
+      "Every delivered product has a file with its life story, and service cases are opened, followed and closed there, from a mail or by the assistant as well."
+    ]
+  },
+  {
+    "version": "2026.12.23.5",
+    "date": "2026-12-23",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.23.5",
+    "notes": [
+      "Importing partners no longer changes a merged duplicate unseen; the row names the partner that was kept.",
+      "A mail that is marked done while its e-invoice is taken over stays done, and all e-invoices of a mail keep their link to the supplier invoice.",
+      "The order board says since when a part for an assembly is overdue and suggests asking the supplier.",
+      "The page of a customer shows cancelled orders as cancelled.",
+      "Searching stock on a warehouse page also works while the page is still loading.",
+      "Contact and payment terms can be added to a customer or supplier that was created without them.",
+      "Mail from customers about an invoice shows at the top of the customer invoices.",
+      "Switching the company while something is being saved no longer leaves the page locked.",
+      "Stock of an article with several versions can be corrected, one version at a time.",
+      "An article import can set the minimum stock and the supplier article number, and clear prices and suppliers.",
+      "The order board says since when a part for an assembly is overdue."
+    ]
+  },
+  {
+    "version": "2026.12.23.4",
+    "date": "2026-12-23",
+    "url": "https://github.com/notbs-org/platform/releases/tag/2026.12.23.4",
+    "notes": [
+      "The article page shows how long deliveries of the article really take.",
+      "\"Check master data\" lists articles without a class, sales price or supplier, next to likely duplicates."
+    ]
+  }
+]
