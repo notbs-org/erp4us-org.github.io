@@ -630,5 +630,14 @@
   "videos.star.title": "Do you like what we are building?",
   "videos.star.text": "A star on GitHub helps more people find us.",
   "videos.star.action": "Star us on GitHub",
-  "videos.link": "Watch nine short videos"
+  "videos.link": "Watch nine short videos",
+  "nav.news": "News",
+  "news.title": "News",
+  "news.intro": "What is new and what it brings you in daily work. Below are the release notes of every version.",
+  "news.since": "Since version",
+  "news.releases": "Release notes",
+  "news.all": "All versions on GitHub",
+  "news.update": "How to install an update",
+  "news.features": "New functions",
+  "news.releasesIntro": "Everything that changed in each version."
 }

@@ -13,7 +13,7 @@
     "github:refresh": "node scripts/github.mjs",
     "links": "python3 scripts/links.py",
     "api:refresh": "node scripts/api.mjs",
-    "community:refresh": "node scripts/community.mjs"
+    "community:refresh": "node scripts/community.mjs && node scripts/releases.mjs"
   },
   "repository": {
     "type": "git",

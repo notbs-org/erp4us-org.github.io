@@ -34,6 +34,7 @@ jobs:
           path: |
             .cache/github.json
             src/community.json
+            src/releases.json
             public/community
           key: github-data-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: github-data-

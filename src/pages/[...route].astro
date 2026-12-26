@@ -10,6 +10,7 @@ import LiveDemo from "../components/LiveDemo.astro";
 import Workflow from "../components/Workflow.astro";
 import ProductFlow from "../components/ProductFlow.astro";
 import ProductTour from "../components/ProductTour.astro";
+import News from "../components/News.astro";
 import Videos from "../components/Videos.astro";
 import CardIcon from "../components/CardIcon.astro";
 import { Picture } from "astro:assets";
@@ -750,6 +751,7 @@ const knowledge = {
         </section>
       </>
     )}
+    {page === "news" && <News {locale} />}
     {page === "devlog" && (
       <section class="panel" aria-labelledby="devlog-list">
         <h2 id="devlog-list">{t("devlog.posts")}</h2>

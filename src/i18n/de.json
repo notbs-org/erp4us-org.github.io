@@ -630,5 +630,14 @@
   "videos.star.title": "Gefällt dir, was hier entsteht?",
   "videos.star.text": "Mit einem Stern auf GitHub finden uns mehr Leute.",
   "videos.star.action": "Stern auf GitHub geben",
-  "videos.link": "Neun kurze Videos ansehen"
+  "videos.link": "Neun kurze Videos ansehen",
+  "nav.news": "Neuigkeiten",
+  "news.title": "Neuigkeiten",
+  "news.intro": "Was neu ist und was es dir im Alltag bringt. Darunter findest du die Release Notes jeder Version.",
+  "news.since": "Seit Version",
+  "news.releases": "Release Notes",
+  "news.all": "Alle Versionen auf GitHub",
+  "news.update": "So spielst du ein Update ein",
+  "news.features": "Neue Funktionen",
+  "news.releasesIntro": "Alles, was sich je Version geändert hat, auf Englisch."
 }

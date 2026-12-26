@@ -1,0 +1,86 @@
+[
+  {
+    "version": "2026.12.26.3",
+    "date": "2026-12-26",
+    "de": {
+      "title": "Rechnungen ohne Auftrag, einmalig oder wiederkehrend",
+      "text": "Wartungsverträge, Lizenzen und Abos legst du einmal an. Ist ein Zeitraum fällig, steht die Rechnung auf der Startseite bereit. Du prüfst sie und stellst sie aus. Auch eine einzelne Dienstleistung lässt sich jetzt ohne Auftrag abrechnen."
+    },
+    "en": {
+      "title": "Invoices without an order, once or recurring",
+      "text": "Set up maintenance contracts, licences and subscriptions once. When a period is due, the invoice waits on the start page. You check it and issue it. A single service can now be invoiced without an order, too."
+    }
+  },
+  {
+    "version": "2026.12.26.2",
+    "date": "2026-12-26",
+    "de": {
+      "title": "Abschlagsrechnung, Skonto und Teilgutschrift",
+      "text": "Größere Aufträge rechnest du in Abschlägen ab, die Schlussrechnung zieht sie wieder ab. Skonto vereinbarst du beim Kunden. Und wenn nur ein Teil einer Rechnung falsch war, schreibst du genau diesen Teil gut."
+    },
+    "en": {
+      "title": "Progress invoices, cash discount and partial credit notes",
+      "text": "Bill larger orders in steps; the final invoice deducts what was billed before. Agree a cash discount with the customer. And if only a part of an invoice was wrong, credit exactly that part."
+    }
+  },
+  {
+    "version": "2026.12.25.7",
+    "date": "2026-12-25",
+    "de": {
+      "title": "Sehen, ob ein Auftrag sich rechnet",
+      "text": "Die Auftragsakte stellt die bisherigen Kosten der Kalkulation gegenüber: Material, Zukauf und Arbeitszeit. So merkst du während der Arbeit, ob die Marge hält, und nicht erst danach."
+    },
+    "en": {
+      "title": "See whether an order pays off",
+      "text": "The order file compares the costs so far with the calculation: material, purchases and working time. You notice while the work is going on whether the margin holds, not afterwards."
+    }
+  },
+  {
+    "version": "2026.12.24.8",
+    "date": "2026-12-24",
+    "de": {
+      "title": "Arbeitszeit mit zwei Klicks",
+      "text": "Zieh einen Auftrag auf den Tag und wähle zwei, vier oder acht Stunden. Oder sag dem Assistenten, woran du gerade arbeitest. Wer keine Zeiterfassung braucht, lässt sie einfach ausgeschaltet."
+    },
+    "en": {
+      "title": "Working time in two clicks",
+      "text": "Drag an order onto the day and choose two, four or eight hours. Or tell the assistant what you are working on. If you need no time tracking, simply leave it switched off."
+    }
+  },
+  {
+    "version": "2026.12.24.4",
+    "date": "2026-12-24",
+    "de": {
+      "title": "Kontoauszug einlesen",
+      "text": "Lade den Kontoauszug deiner Bank hoch. Zu jedem Zahlungseingang wird die passende Rechnung vorgeschlagen, bei Zweifeln mit Hinweis. Gebucht wird erst, wenn du bestätigst."
+    },
+    "en": {
+      "title": "Read a bank statement",
+      "text": "Upload your bank statement. Every incoming payment comes with the invoice that fits, and with a note when in doubt. Nothing is booked until you confirm it."
+    }
+  },
+  {
+    "version": "2026.12.23.10",
+    "date": "2026-12-23",
+    "de": {
+      "title": "Dein eigenes KI-Programm anschließen",
+      "text": "Dein KI-Programm kann auf Wunsch lesen und Angebote, Aufträge oder Artikel vorbereiten. Du legst je Firma fest, was es darf, und bestätigst jede Änderung selbst."
+    },
+    "en": {
+      "title": "Connect your own AI program",
+      "text": "If you allow it, your AI program can read data and prepare quotations, orders or articles. You decide for each company what it may do, and you confirm every change yourself."
+    }
+  },
+  {
+    "version": "2026.12.23.6",
+    "date": "2026-12-23",
+    "de": {
+      "title": "Die Produktakte: alles zu einer ausgelieferten Maschine",
+      "text": "Vom Auftrag über verbaute Teile und Seriennummern bis zum Servicefall steht alles an einer Stelle. Ruft ein Kunde an, reicht die Seriennummer."
+    },
+    "en": {
+      "title": "The product file: everything about a delivered machine",
+      "text": "From the order through built-in parts and serial numbers to the service case, everything is in one place. When a customer calls, the serial number is enough."
+    }
+  }
+]
