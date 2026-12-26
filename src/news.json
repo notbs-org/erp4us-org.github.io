@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.26.7",
+    "date": "2026-12-26",
+    "de": {
+      "title": "Dienstleister, Kleinunternehmer und eigene Projekte",
+      "text": "Geleistete Stunden übernimmst du mit einem Klick in die Rechnung. Kleinunternehmer stellen Rechnungen ohne Umsatzsteuer aus. Eigene Projekte führst du als internen Auftrag. Und was du nicht brauchst, etwa Lager oder Fertigung, schaltest du ab. Die Auftragsakte zeigt jetzt gleich oben, was geplant war und was bisher angefallen ist."
+    },
+    "en": {
+      "title": "Service providers, small businesses and your own projects",
+      "text": "Hours worked go on the invoice with one click. Small businesses invoice without VAT. Run your own projects as internal orders. And switch off what you do not need, such as warehouse or manufacturing. The order file now shows at the top what was planned and what it has cost so far."
+    }
+  },
+  {
     "version": "2026.12.26.3",
     "date": "2026-12-26",
     "de": {
