@@ -14,6 +14,7 @@ export const pages = [
   "machine-building",
   "manufacturing",
   "warehouse",
+  "services",
   "roadmap",
   "community",
   "contribute",
